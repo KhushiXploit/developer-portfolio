@@ -1,0 +1,14 @@
+===== System Information Report =====
+Date: Mon Nov 30 09:12:11 AM EST 2026
+Hostname: kali
+User: kali
+CPU Model:                               11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+CPU Cores: 2
+Total RAM: 3.3Gi
+Disk Usage: /dev/sda1        79G   17G   58G  22% /
+Top 3 Processes by CPU:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         736  1.5  5.9 797816 205068 tty7    Ssl+ 08:52   0:17 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        1116  0.4  0.0 215476  3368 ?        Sl   08:52   0:04 /usr/bin/VBoxClient --draganddrop
+kali        2048  0.3  3.6 10291500 125812 pts/1 Sl   08:53   0:04 pwsh
+===== Report Done =====
