@@ -1,14 +1,26 @@
+======================================
+System Information Report
 Name: Khushi
-Roll No: 2601660058
-Date: 30 November 2026
-=== System Info ===
-OS: Linux kali 6.19.14+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.19.14-1+kali1 (2026-05-05) x86_64 GNU/Linux
-CPU Cores: 2
-Total Memory: 3.3Gi
-Used Memory: 1.1Gi
-=== Top 3 Processes ===
+Roll Number: 2601660058
+Date: Mon Nov 30 12:52:57 PM EST 2026
+======================================
+
+--- CPU Information ---
+ 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+Number of Cores: 2
+CPU(s):                                  2
+Model name:                              11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+
+--- Memory Information ---
+Total: used | Used: free | Free: shared
+Total: 3.3Gi | Used: 1.1Gi | Free: 330Mi
+
+--- Top 3 Processes by CPU Usage ---
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root         736  2.3  5.9 799500 206572 tty7    Rsl+ 08:52   3:13 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
-kali        1099  0.0  4.3 354352 150056 ?       Sl   08:52   0:00 /usr/bin/VBoxClient --clipboard
-kali        1185  0.6  4.1 1385112 143140 ?      Sl   08:52   0:52 xfwm4
-Report generated successfully
+kali      120613  100  0.1   9684  4548 pts/1    R+   12:52   0:00 ps aux --sort=-%cpu
+root         736  1.7  5.9 799500 206508 tty7    Ssl+ 08:52   4:18 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        1185  0.7  3.8 1392396 133556 ?      Sl   08:52   1:52 xfwm4
+
+======================================
+Report generated successfully.
+======================================

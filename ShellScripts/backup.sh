@@ -1,13 +1,29 @@
 #!/bin/bash
+# Author: Khushi - Roll: 2601660058
+# Folder Backup Script
+
 if [ -z "$1" ]; then
-  echo "Usage: ./backup.sh <folder_to_backup>"
+  echo "Usage: ./backup.sh <folder>"
   exit 1
 fi
+
 if [ ! -d "$1" ]; then
-  echo "Error: Folder does not exist"
+  echo "Error: Folder '$1' does not exist!"
   exit 1
 fi
-mkdir -p ~/DeveloperPortfolio_Backups
-BACKUP_FILE=~/DeveloperPortfolio_Backups/backup_$(date +%Y-%m-%d_%H-%M-%S).tar.gz
+
+BACKUP_DIR="$HOME/DeveloperPortfolio_Backups"
+mkdir -p "$BACKUP_DIR"
+
+TIMESTAMP=$(date +%Y-%m-%d_%H-%M-%S)
+BACKUP_FILE="$BACKUP_DIR/backup_${TIMESTAMP}.tar.gz"
+
 tar -czf "$BACKUP_FILE" "$1"
-echo "Backup created: $BACKUP_FILE"
+
+SIZE=$(du -h "$BACKUP_FILE" | cut -f1)
+
+echo "Backup created successfully!"
+echo "Backup File: $BACKUP_FILE"
+echo "Size: $SIZE"
+
+echo "[$TIMESTAMP] Backup of $1 -> $BACKUP_FILE ($SIZE) - SUCCESS" >> "$BACKUP_DIR/backup.log"
