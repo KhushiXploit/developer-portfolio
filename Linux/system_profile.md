@@ -1,22 +1,29 @@
-# System Profile - KhushiXploit
-BCA Cyber Security Student | Kali Linux
-| Component | Specification |
-| :--- | :--- |
-| CPU Model | Intel Core i5 |
-| Number of Cores | 8 |
-| Total RAM | 8 GB |
-| Primary Storage | 512 GB SSD |
-| GPU Model | Intel UHD Graphics |
-| Operating System | Kali Linux |
-| Kernel Version | 6.5.0 |
-## Decimal to Binary Conversion
-Number: 45 (Decimal)
-45 / 2 = 22 remainder 1
-22 / 2 = 11 remainder 0
-11 / 2 = 5 remainder 1
-5 / 2 = 2 remainder 1
-2 / 2 = 1 remainder 0
-1 / 2 = 0 remainder 1
-Remainders ulta padho: 101101
-So, 45 in Decimal = 101101 in Binary
-Verification: 1*32 + 0*16 + 1*8 + 1*4 + 0*2 + 1*1 = 45
+# System Profile
+
+## OS
+- OS: Kali Linux
+- Kernel: 6.19.14+kali-amd64
+- Architecture: amd64
+- Command Used: uname -r
+
+## CPU
+- Model Name: 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+- Total CPU(s): 2
+- On-line CPU(s) list: 0,1
+- Command Used: lscpu
+
+## Memory (RAM)
+- Total: 3.3Gi
+- Used: 1.1Gi
+- Free: 1.0Gi
+- Shared: 44Mi
+- Buff/Cache: 1.4Gi
+- Available: 2.2Gi
+- Swap Total: 953Mi
+- Command Used: free -h
+
+## Storage
+- Disk: sda - 80.1G disk
+- Partition: sda1 - 80.1G part mounted on /
+- Optical: sr0 - 1024M rom
+- Command Used: lsblk
