@@ -128,6 +128,3 @@ Thank You!
 
 
 
-4. *Commit changes* daba de
-
-Bata, ab iska *PPT* bana du viva ke liye?
