@@ -2,8 +2,8 @@
 BCA Cyber Security Student
 
 GitHub: github.com/KhushiXploit
-LinkedIn: linkedin.com/in/khushi
-Email: khushi@example.com
+LinkedIn: www.linkedin.com/in/khushi-prajapati-76a001434
+Email: khushiprajapati93104@gmail.com
 
 ## Education
 BCA Cyber Security - KR MANGALAM UNIVERSITY
